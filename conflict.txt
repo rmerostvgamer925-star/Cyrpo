@@ -1,1 +1,1 @@
-Версия из feature-1 и feature-2 (конфликт решён)
+Версия из feature-1 и feature-2 (конфликт решён)Изменение в main для rebase
